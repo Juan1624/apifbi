@@ -1,0 +1,72 @@
+/* ======== ESTILOS GENERALES ======== */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+#menu nav {
+  background: #222;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+#menu button {
+  background: #444;
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#menu button:hover {
+  background: #666;
+}
+
+/* ======== CONTENIDO ======== */
+#app {
+  padding: 20px;
+}
+
+h1, h2 {
+  color: #222;
+}
+
+/* ======== LISTA FBI ======== */
+#lista div, #fav div {
+  background: white;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}
+
+.btnDetalle {
+  background: #2196f3;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btnDetalle:hover {
+  background: #0d7ed6;
+}
+
+#guardarFBI, #volverFBI {
+  margin-right: 10px;
+  background: #222;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: none;
+}
+
+#guardarFBI:hover, #volverFBI:hover {
+  background: #555;
+}
